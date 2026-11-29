@@ -1,39 +1,31 @@
-# 🎒 Campus Lost & Found Management System
+# Campus Lost & Found Management System
 
-A web-based Lost & Found Management System designed for college campuses. The system helps students report lost items and view items available at the Admin Office, while providing administrators with tools to manage lost and found records efficiently.
+A web-based Lost & Found Management System developed to simplify reporting lost items and managing found belongings within a college campus.
 
-## 🚀 Project Status
+## Features
 
-🛠️ Currently under development.
+- **Home Page:** Provides an overview and navigation to the main sections.
+- **Report Lost:** Allows users to submit reports of lost items.
+- **Lost Items:** Browse items reported as lost.
+- **Found Items:** View found items recorded by the administrator.
+- **Item Details:** View detailed information about individual items.
+- **Admin Login:** Secure access to administrative functions.
+- **Admin Dashboard:** Manage found-item records and update their status.
+- **Claimed Items:** View items that have been successfully claimed.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-- React
-- Vite
-- HTML5
-- CSS3
-- JavaScript (ES6+)
+- **Frontend:** React, Vite, HTML5, CSS3, JavaScript
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB Atlas
+- **Routing:** React Router
+- **Deployment:** Vercel (Frontend), Render (Backend)
+- **Version Control:** Git & GitHub
 
-## 📋 Planned Features
+## Project Objective
 
-- Home Page
-- Lost Items
-- Found Items
-- Report Lost Item
-- Item Details
-- About Page
-- Admin Login
-- Admin Dashboard
-
-## 🎯 Development Roadmap
-
-- ✅ Project Planning
-- ✅ React Project Setup
-- ⏳ UI Development
-- ⏳ React Components
-- ⏳ Backend (Node.js & Express)
-- ⏳ MongoDB Integration
+To provide a centralized platform for reporting lost items, browsing found belongings, and making the item recovery process more organized and accessible within a college campus.
 
 ---
 
-Developed as part of my MERN Stack learning journey.
+Developed as an independent project using skills acquired during MERN Stack training.
