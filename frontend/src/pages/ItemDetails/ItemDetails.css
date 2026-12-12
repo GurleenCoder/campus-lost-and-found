@@ -65,31 +65,46 @@
     margin-bottom:35px;
 }
 
-.claim-box{
-    display:flex;
-    gap:18px;
-    align-items:flex-start;
-    background:white;
-    padding:22px;
-    border-radius:16px;
-    box-shadow:0 8px 20px rgba(0,0,0,.06);
-    margin-bottom:35px;
+
+.claim-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    width: 100%;
+    padding: 24px 26px;
+    margin-bottom: 35px;
+    box-sizing: border-box;
+    background: #F8FBF8;
+    border-left: 5px solid #2E7D32;
+    border-radius: 14px;
+    box-shadow: none;
 }
 
-.claim-box svg{
-    color:#2E7D32;
-    flex-shrink:0;
+.claim-box svg {
+    color: #2E7D32;
+    flex-shrink: 0;
+    margin-top: 2px;
 }
 
-.claim-box h4{
-    margin-bottom:8px;
-    color:#1B4332;
+.claim-box div {
+    flex: 1;
+    min-width: 0;
 }
 
-.claim-box p{
-    line-height:1.7;
-    color:#666;
+.claim-box h4 {
+    margin: 0 0 10px;
+    color: #1B4332;
+    font-size: 1.05rem;
+    line-height: 1.4;
 }
+
+.claim-box p {
+    margin: 0;
+    line-height: 1.8;
+    color: #666;
+    font-size: 0.98rem;
+}
+
 
 .back-btn{
     display:inline-flex;

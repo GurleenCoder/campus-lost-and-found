@@ -63,20 +63,6 @@
     max-width:850px;
 }
 
-.claim-box{
-    display:flex;
-    gap:20px;
-    align-items:flex-start;
-    background:white;
-    padding:28px;
-    border-radius:18px;
-    box-shadow:none;
-    background:#F8FBF8;
-    margin-bottom:42px;
-    border-left:5px solid #2E7D32;
-}
-
-
 .claim-box {
     display: flex;
     gap: 16px;
