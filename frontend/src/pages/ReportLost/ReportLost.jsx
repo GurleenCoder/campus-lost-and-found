@@ -84,11 +84,11 @@ const handleSubmit = async (e) => {
             </label>
 
             <input
-  type="date"
-  name="dateLost"
-  value={formData.dateLost}
+  type="text"
+  name="itemName"
+  value={formData.itemName}
   onChange={handleChange}
-  max={today}
+  placeholder="Enter item name"
   required
 />
           </div>
@@ -129,6 +129,8 @@ const handleSubmit = async (e) => {
           name="dateLost"
           value={formData.dateLost}
           onChange={handleChange}
+          max={today}
+          required
         />
           </div>
 
