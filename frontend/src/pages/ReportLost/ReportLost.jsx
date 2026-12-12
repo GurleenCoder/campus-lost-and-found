@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 
 function ReportLost() {
+  const today = new Date().toLocaleDateString("en-CA");
   const [formData, setFormData] = useState({
   itemName: "",
   category: "",
@@ -83,13 +84,16 @@ const handleSubmit = async (e) => {
             </label>
 
             <input
-              type="text"
-              name="itemName"
-              value={formData.itemName}
-              onChange={handleChange}
-              placeholder="Enter item name"
-            />
+  type="date"
+  name="dateLost"
+  value={formData.dateLost}
+  onChange={handleChange}
+  max={today}
+  required
+/>
           </div>
+
+
 
           <div className="input-group">
             <label>

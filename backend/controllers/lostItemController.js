@@ -4,8 +4,31 @@ const LostItem = require("../models/LostItem");
 // @route   POST /api/lost-items
 // @access  Public
 
+
 const createLostItem = async (req, res) => {
   try {
+    const { dateLost } = req.body;
+
+    // Get today's date in YYYY-MM-DD format
+    const now = new Date();
+    const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+
+    // Check if dateLost is missing or invalid
+    if (!dateLost || isNaN(Date.parse(dateLost))) {
+      return res.status(400).json({
+        success: false,
+        message: "Please provide a valid date lost.",
+      });
+    }
+
+    // Prevent future dates
+    if (dateLost > today) {
+      return res.status(400).json({
+        success: false,
+        message: "Date lost cannot be in the future.",
+      });
+    }
+
     const lostItem = await LostItem.create(req.body);
 
     res.status(201).json({
@@ -20,6 +43,7 @@ const createLostItem = async (req, res) => {
     });
   }
 };
+
 
 // @desc    Get all lost items
 // @route   GET /api/lost-items
