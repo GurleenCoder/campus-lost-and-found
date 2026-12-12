@@ -224,7 +224,7 @@ const handleClaim = async (id) => {
 </div>
         <div className="recent-items">
 
-          <h2>Recent Lost Reports</h2>
+          <h2>All Lost Reports</h2>
 
           <table>
 
@@ -242,11 +242,7 @@ const handleClaim = async (id) => {
 
             <tbody>
 
-  {lostItems
-  .slice()
-  .reverse()
-  .slice(0, 5)
-  .map((item) => (
+  {lostItems.map((item) => (
     <tr key={item._id}>
       <td>{item.itemName}</td>
 
