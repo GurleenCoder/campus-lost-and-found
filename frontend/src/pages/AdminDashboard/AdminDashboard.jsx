@@ -226,6 +226,8 @@ const handleClaim = async (id) => {
 
           <h2>All Lost Reports</h2>
 
+          <div className="lost-reports-scroll">
+
           <table>
 
             <thead>
@@ -274,6 +276,8 @@ const handleClaim = async (id) => {
 </tbody>
 
           </table>
+
+        </div>
 
         </div>
 
